@@ -1,0 +1,6 @@
+{
+  "name": "MainStreet Automation",
+  "description": "AI Automation Agency helping local businesses rescue missed calls, boost reviews, and automate administrative tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
